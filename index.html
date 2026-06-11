@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Las Palmas Latin Grill — Authentic Cuban Kitchen · Tampa, FL</title>
+<meta name="description" content="Slow-roasted lechón asado, award-winning Tampa Cubanos and the soul of Havana — Las Palmas Latin Grill, New Tampa's authentic Cuban kitchen.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-loading>
+
+<!-- ══════════ PRELOADER ══════════ -->
+<div class="preloader" id="preloader">
+  <div class="preloader__inner">
+    <div class="preloader__word">
+      <span class="preloader__char">L</span><span class="preloader__char">A</span><span class="preloader__char">S</span><span class="preloader__char">&nbsp;</span><span class="preloader__char">P</span><span class="preloader__char">A</span><span class="preloader__char">L</span><span class="preloader__char">M</span><span class="preloader__char">A</span><span class="preloader__char">S</span>
+    </div>
+    <div class="preloader__sub">Cocina Cubana · Est. Tampa</div>
+    <div class="preloader__count" id="preloaderCount">0</div>
+  </div>
+  <div class="preloader__panel preloader__panel--top"></div>
+  <div class="preloader__panel preloader__panel--bottom"></div>
+</div>
+
+<!-- ══════════ CURSOR ══════════ -->
+<div class="cursor" id="cursor"><span class="cursor__label" id="cursorLabel"></span></div>
+
+<!-- ══════════ NAV ══════════ -->
+<header class="nav" id="nav">
+  <a href="#hero" class="nav__logo" data-magnetic>Las Palmas<span>Latin Grill</span></a>
+  <nav class="nav__links">
+    <a href="#story" class="nav__link" data-hover>La Historia</a>
+    <a href="#signatures" class="nav__link" data-hover>Signatures</a>
+    <a href="#menu" class="nav__link" data-hover>El Menú</a>
+    <a href="#visit" class="nav__link" data-hover>Visit</a>
+  </nav>
+  <a href="tel:8139915500" class="nav__cta" data-magnetic data-hover>
+    <span class="nav__cta-dot"></span>Order · (813) 991-5500
+  </a>
+  <button class="nav__burger" id="burger" aria-label="Menu">
+    <span></span><span></span>
+  </button>
+</header>
+
+<!-- ══════════ MOBILE MENU ══════════ -->
+<div class="mmenu" id="mmenu">
+  <nav class="mmenu__links">
+    <a href="#story" class="mmenu__link">La Historia</a>
+    <a href="#signatures" class="mmenu__link">Signatures</a>
+    <a href="#menu" class="mmenu__link">El Menú</a>
+    <a href="#visit" class="mmenu__link">Visit Us</a>
+    <a href="tel:8139915500" class="mmenu__link mmenu__link--accent">(813) 991-5500</a>
+  </nav>
+</div>
+
+<main id="main">
+
+  <!-- ══════════ HERO ══════════ -->
+  <section class="hero" id="hero">
+    <canvas id="emberCanvas" class="hero__canvas"></canvas>
+    <div class="hero__grain"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow"><span class="hero__eyebrow-line"></span>Auténtica Cocina Cubana — New Tampa</p>
+      <h1 class="hero__title">
+        <span class="hero__title-line"><span class="split" data-split>LAS</span></span>
+        <span class="hero__title-line hero__title-line--indent"><span class="split" data-split>PALMAS</span></span>
+      </h1>
+      <div class="hero__script">latin grill</div>
+      <div class="hero__bottom">
+        <p class="hero__lede">Slow fire. Citrus mojo. The vintage soul of Havana,<br>roasted daily on County Line Road.</p>
+        <a href="#menu" class="hero__btn" data-magnetic data-hover-label="El Menú">
+          <span>Explore the menu</span>
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 5v14m0 0l-6-6m6 6l6-6" stroke="currentColor" stroke-width="1.5"/></svg>
+        </a>
+      </div>
+    </div>
+    <figure class="hero__dish" id="heroDish">
+      <img src="img/moropork.jpg" alt="Lechón asado with moro rice">
+      <figcaption>Lechón Asado · since day one</figcaption>
+    </figure>
+    <div class="hero__scrollcue"><span></span>scroll</div>
+  </section>
+
+  <!-- ══════════ MARQUEE ══════════ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" id="marqueeTrack">
+      <span>Lechón Asado ✺ Tampa Cubano ✺ Ropa Vieja ✺ Vaca Frita ✺ Tostones ✺ Caldo Gallego ✺ Medianoche ✺ Flan de la Casa ✺&nbsp;</span>
+      <span>Lechón Asado ✺ Tampa Cubano ✺ Ropa Vieja ✺ Vaca Frita ✺ Tostones ✺ Caldo Gallego ✺ Medianoche ✺ Flan de la Casa ✺&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ══════════ STORY ══════════ -->
+  <section class="story" id="story">
+    <div class="story__head">
+      <p class="section-tag" data-reveal>01 — La Historia</p>
+      <h2 class="story__title" data-split-lines>A little piece of<br><em>Havana</em> in Tampa</h2>
+    </div>
+    <div class="story__grid">
+      <figure class="story__img story__img--tall" data-parallax="-8">
+        <img src="img/shrimp.jpg" alt="Garlic shrimp" loading="lazy">
+      </figure>
+      <div class="story__body">
+        <p class="story__text" data-reveal>Tucked inside a restored building in New Tampa, Las Palmas brings back the Havana of vinyl records, baseball legends and slow Sunday lunches. Vintage Cuban décor on the walls — <em>músicos y peloteros</em> — and lechón in the oven.</p>
+        <p class="story__text" data-reveal>Everything starts with mojo: garlic, lime, time. Our pork roasts low and slow until it surrenders. Our Cubanos are pressed the Tampa way — with salami, the way this city invented it.</p>
+        <div class="story__stats">
+          <div class="stat" data-reveal><span class="stat__num" data-count="100">0</span><span class="stat__unit">%</span><p>Cuban recipes,<br>cooked from scratch</p></div>
+          <div class="stat" data-reveal><span class="stat__num" data-count="12">0</span><span class="stat__unit">hr</span><p>Slow-roast<br>on our lechón</p></div>
+          <div class="stat" data-reveal><span class="stat__num" data-count="6">0</span><span class="stat__unit">days</span><p>A week, fresh —<br>Sundays we rest</p></div>
+        </div>
+      </div>
+      <figure class="story__img story__img--wide" data-parallax="6">
+        <img src="img/interior.jpg" alt="Las Palmas dining room" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ══════════ SIGNATURES (horizontal scroll) ══════════ -->
+  <section class="sig" id="signatures">
+    <div class="sig__pin" id="sigPin">
+      <div class="sig__head">
+        <p class="section-tag">02 — Signatures</p>
+        <h2 class="sig__title">Platos<br>de la Casa</h2>
+        <p class="sig__hint">— keep scrolling</p>
+      </div>
+      <div class="sig__track" id="sigTrack">
+        <article class="card" data-hover-label="Ver">
+          <div class="card__imgwrap"><img src="img/moropork.jpg" alt="Mojo roasted pork" loading="lazy"></div>
+          <div class="card__meta"><span class="card__no">①</span><h3>Mojo Roasted Pork</h3><p>Citrus &amp; spice marinade, slow-roasted until it falls apart. Served over moro.</p><span class="card__price">$16</span></div>
+        </article>
+        <article class="card" data-hover-label="Ver">
+          <div class="card__imgwrap"><img src="img/tamal.jpg" alt="Cuban tamal" loading="lazy"></div>
+          <div class="card__meta"><span class="card__no">②</span><h3>Tamal Cubano</h3><p>Fresh corn masa, steamed in the husk, crowned with mojo pork.</p><span class="card__price">$9</span></div>
+        </article>
+        <article class="card" data-hover-label="Ver">
+          <div class="card__imgwrap"><img src="img/shrimp.jpg" alt="Shrimp in garlic sauce" loading="lazy"></div>
+          <div class="card__meta"><span class="card__no">③</span><h3>Camarones al Ajillo</h3><p>Shrimp sautéed in garlic-lime butter with a splash of white wine.</p><span class="card__price">$16</span></div>
+        </article>
+        <article class="card" data-hover-label="Ver">
+          <div class="card__imgwrap"><img src="img/porkchops.jpg" alt="Grilled pork chops" loading="lazy"></div>
+          <div class="card__meta"><span class="card__no">④</span><h3>Grilled Pork Chops</h3><p>Seasoned hard, grilled over flame for that smoky edge.</p><span class="card__price">$23</span></div>
+        </article>
+        <article class="card" data-hover-label="Ver">
+          <div class="card__imgwrap"><img src="img/masas.jpg" alt="Fried pork bites" loading="lazy"></div>
+          <div class="card__meta"><span class="card__no">⑤</span><h3>Masas de Puerco</h3><p>Marinated pork fried golden, topped with raw mojo &amp; onions.</p><span class="card__price">$16</span></div>
+        </article>
+        <article class="card" data-hover-label="Ver">
+          <div class="card__imgwrap"><img src="img/flan.jpg" alt="Flan de la casa" loading="lazy"></div>
+          <div class="card__meta"><span class="card__no">⑥</span><h3>Flan de la Casa</h3><p>Silk, caramel, nothing else. The only correct ending.</p><span class="card__price">$7</span></div>
+        </article>
+        <article class="card card--cta">
+          <a href="#menu" data-hover-label="Go"><span>See the<br>full menu</span><svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14m0 0l-6-6m6 6l-6 6" stroke="currentColor" stroke-width="1.5"/></svg></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ MENU ══════════ -->
+  <section class="menu" id="menu">
+    <div class="menu__head">
+      <p class="section-tag" data-reveal>03 — El Menú</p>
+      <h2 class="menu__title" data-split-lines>Pick your<br><em>plato</em></h2>
+    </div>
+    <div class="menu__tabs" id="menuTabs">
+      <button class="menu__tab is-active" data-cat="starters" data-hover>Starters</button>
+      <button class="menu__tab" data-cat="soups" data-hover>Soups &amp; Salads</button>
+      <button class="menu__tab" data-cat="sandwiches" data-hover>Sandwiches</button>
+      <button class="menu__tab" data-cat="entrees" data-hover>Entrées</button>
+      <button class="menu__tab" data-cat="sides" data-hover>Sides &amp; Kids</button>
+    </div>
+    <div class="menu__list" id="menuList"></div>
+    <div class="menu__preview" id="menuPreview"><img src="img/moropork.jpg" alt=""></div>
+    <div class="menu__foot" data-reveal>
+      <p>Plates come the Cuban way — generous. Most entrées include rice &amp; beans.</p>
+      <a class="btn-pill" href="tel:8139915500" data-magnetic data-hover>Order for pickup ↗</a>
+    </div>
+  </section>
+
+  <!-- ══════════ VISIT ══════════ -->
+  <section class="visit" id="visit">
+    <div class="visit__inner">
+      <p class="section-tag section-tag--light" data-reveal>04 — Ven a Vernos</p>
+      <h2 class="visit__title" data-split-lines>Come<br>hungry.</h2>
+      <div class="visit__cols">
+        <div class="visit__col" data-reveal>
+          <h4>Find us</h4>
+          <p>6431 E. County Line Rd, Ste 104<br>Tampa, FL 33647</p>
+          <a href="https://maps.google.com/?q=Las+Palmas+Latin+Grill+Tampa" target="_blank" rel="noopener" class="visit__link" data-hover>Open in Maps ↗</a>
+        </div>
+        <div class="visit__col" data-reveal>
+          <h4>Hours</h4>
+          <ul class="visit__hours">
+            <li><span>Mon — Thu</span><span>11a — 8p</span></li>
+            <li><span>Fri — Sat</span><span>11a — 9p</span></li>
+            <li class="is-closed"><span>Sunday</span><span>Cerrado</span></li>
+          </ul>
+          <p class="visit__now" id="openNow"></p>
+        </div>
+        <div class="visit__col" data-reveal>
+          <h4>Catering</h4>
+          <p>Lechón for fifty? A Cubano tower for the office? We cater holidays, weddings &amp; everything between.</p>
+          <a href="tel:8139915500" class="visit__link" data-hover>Get a quote ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer class="footer">
+    <a href="tel:8139915500" class="footer__big" data-hover-label="Call">
+      <span class="footer__big-line" data-split>HASTA</span>
+      <span class="footer__big-line" data-split>PRONTO</span>
+    </a>
+    <div class="footer__bar">
+      <p>© <span id="year"></span> Las Palmas Latin Grill — Tampa, FL</p>
+      <div class="footer__social">
+        <a href="https://www.facebook.com/laspalmaslatingrill" target="_blank" rel="noopener" data-hover>Facebook</a>
+        <a href="https://www.instagram.com/laspalmaslatingrill" target="_blank" rel="noopener" data-hover>Instagram</a>
+        <a href="tel:8139915500" data-hover>(813) 991-5500</a>
+      </div>
+      <p class="footer__credit">Concept redesign · GSAP + Three.js</p>
+    </div>
+  </footer>
+
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
